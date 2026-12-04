@@ -1,3 +1,61 @@
+# 💫 Hi 👋, I'm Manish Kumar
+
+**An Aspiring Automation Developer | n8n Workflow Automation | Business Process Automation | JavaScript**
+
+📍 Based in India
+
+📧 **Email:** manishgarhi@gmail.com  
+Open to collaboration, freelance projects, and remote automation opportunities.
+
+---
+
+### 🚀 About Me
+
+- 🔭 **Currently Working On:** Real-world business automation projects using n8n.
+- 🌱 **Currently Learning:** JavaScript, API Integrations, Webhooks, JSON, and Advanced Workflow Automation.
+- 👯 **Looking to Collaborate On:** n8n Automation, CRM Systems, Lead Management, and Business Process Automation.
+- 🤝 **Interested In:** Solving business problems through practical automation solutions.
+- 💬 **Ask Me About:** n8n, Google Sheets Automation, JSON, Workflow Logic, API Integrations, and Error Handling.
+- 📫 **How to Reach Me:** manishgarhi@gmail.com
+- ⚡ **Fun Fact:** I enjoy turning repetitive manual business processes into automated workflows.
+
+---
+
+### 🛠️ Tech Stack
+
+- **Automation:** n8n
+- **Data Management:** Google Sheets, JSON
+- **Programming:** JavaScript (Basic)
+- **Integrations:** APIs, Webhooks
+- **Workflow Logic:** IF, Switch, Merge, Loops, Data Processing
+- **Monitoring:** Error Handling, Centralized Error Monitoring
+- **Tools:** GitHub
+
+---
+
+### 📂 Current Projects
+
+**1. Coaching Institute – Lead Management Automation**
+
+- Lead Capture and Validation
+- Duplicate Lead Detection
+- Hot & Cold Lead Classification
+- Automated Follow-up Scheduling
+- Google Sheets Integration
+
+**2. Centralized Error Monitoring System**
+
+- Automated Workflow Failure Detection
+- Error Logging and Classification
+- Error Severity Identification
+- Telegram and Gmail Notifications
+- Execution Tracking and Retry Monitoring
+
+---
+
+### 🎯 My Goal
+
+To build reliable, scalable business automation solutions that reduce manual work, improve operational efficiency, and solve real-world business problems.
 # 💫 About Me:
 ### About Me<br><br>- Currently building real-world business automation solutions using n8n.<br>- Working on Lead Management, CRM Automation and Centralized Error Monitoring systems.<br>- Interested in collaborating on workflow automation and business process improvement projects.<br>- Looking to connect with developers, automation professionals and businesses.<br>- Currently learning JavaScript, API integrations, Webhooks and advanced workflow automation.<br>- Ask me about n8n, Google Sheets automation, JSON, workflow logic and error handling.<br>- I believe in solving real business problems through practical automation.
 
