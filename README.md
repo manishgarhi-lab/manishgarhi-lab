@@ -28,9 +28,8 @@ Open to collaboration, freelance projects, and remote automation opportunities.
 - **Programming:** JavaScript (Basic)
 - **Integrations:** APIs, Webhooks
 - **Workflow Logic:** IF, Switch, Merge, Loops, Data Processing
-- **Monitoring:** Error Handling, Centralized Error Monitoring
-- **Tools:** GitHub
-
+- **Error Monitoring:** Error Handling, Error Classification, Telegram & Gmail Alerts
+- **Version Control:** GitHub
 ---
 
 ### 📂 Current Projects
